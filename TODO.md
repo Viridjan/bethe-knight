@@ -13,18 +13,19 @@ Follow the [cluster/connector/secret/shortcut plan](docs/STORY_DESIGN.md#0-curre
 - [ ] Build the island's west → marsh → rocky plateau → volcano progression, north/south/east shore satellites, and maze/surface cross-links. Preserve useful existing rooms/IDs and hand-shaped shore pools.
 - [ ] Place thick water, giant feet, heat previews, cool retreat points and later movement/heat-resistance rewards. Do not require giant climbing, hidden upgrades or an ability obtainable only beyond its own gate.
 - [ ] Author the remaining [accepted rewards and village return route](docs/plans/PROGRESSION_REWARDS.md): Ape dash, marsh double jump, cool-foothill heat resistance and the canopy return. Sword/climb placements are delivered. The initial wavedash gap remains a pre-departure return gate, with a jump-only alternate route.
+  - [ ] Author the accepted village skill-point quests and broader ability-page presentation. [Climb and stamina-orb policies are settled](docs/plans/PROGRESSION_REWARDS.md); dash crystals are removed.
 - [ ] Author teaching encounters for existing timed spikes/triggers/patrols and optional discoveries. New discoveries are interactable fragments, upgrades, NPCs or encounters; no new passive stars.
 - [ ] Validate seams, four-sided resizing, conditional variants, safe entrances/spawns, progression-state reachability, quest events and shortcut travel times. Keep isolated movement tests separate from full encounter tests.
 
 ## Systems and design work
 
-- [ ] Add accurate cornered coverage for further flying/leap/projectile runners as their shared models are implemented. [Grounded Hornback/library charge coverage is delivered](reports/ordinary-cornered-2026-11-10/README.md), alongside the existing Ape adapter.
-- [ ] General enemy composition: conditions/phases, active summoners, configurable attached weapons/effects, conditional death actions, item drops and explosions. Shared health, patrol and brood foundations already exist.
-- [ ] Implement the [reviewed Enemy-tab composition model](docs/plans/ENEMY_COMPOSITION_REVIEW.md) in small supported slices; preserve current Ape phase/loadout controls and existing catalogue/profile authority. The review is complete; generic runtime/schema/UI changes remain.
+- [ ] Enemies
+  - [ ] Composition: implement the [reviewed Enemy-tab composition model](docs/plans/ENEMY_COMPOSITION_REVIEW.md) in small supported slices; preserve current Ape phase/loadout controls and existing catalogue/profile authority. The review is complete; generic runtime/schema/UI changes remain.
+  - [ ] Still missing from it: conditions/phases, active summoners, configurable attached weapons/effects, conditional death actions, item drops and explosions. Shared health, patrol and brood foundations already exist.
+  - [ ] Add accurate cornered coverage for further flying/leap/projectile runners as their shared models are implemented. [Grounded Hornback/library charge coverage is delivered](reports/ordinary-cornered-2026-11-10/README.md), alongside the existing Ape adapter.
 - [ ] Complete progressive occluded hidden-tile discovery, pogo/non-pogo hazard distinctions, damage-based tough walls and a distinct hidden-wall discovery sound. Punch reveal and three-hit sword-breakable walls already exist.
 - [ ] Decide final stat names/budget and the multi-hit damage/knockback contract before implementing Dexterity/Constitution/Attack derivation or route-affecting base nerfs.
 - [ ] Finish net capture animation, flexible bridges and lighthouse mirror/flame interaction; place dialogue/quests and agreed branch rewards.
-- [ ] Author the accepted village skill-point quests and broader ability-page presentation. [Climb and stamina-orb policies are settled](docs/plans/PROGRESSION_REWARDS.md); dash crystals are removed.
 - [ ] Evaluate positional audio and research elevation cues before implementing them.
 - [ ] Develop region-specific real-world references/city-jungle direction and update visible legacy protagonist labels where appropriate; preserve licensed source names and save-directory compatibility.
 - [ ] General story-event graph authoring, save slots, map stations, per-screen exploration and animation-driven state endings remain later system work; named flags and NPC transactions are already available.
